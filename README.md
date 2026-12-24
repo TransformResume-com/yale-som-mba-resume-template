@@ -10,6 +10,14 @@
 
 A one-page MBA resume for business school students and career switchers applying for finance, consulting and general management roles. Bold name with a focus word at the right, education first, then dense experience with places and dates at the right edge, in a Times-style serif.
 
+## Who this is for
+
+Students and graduates of Yale SOM MBA (YALE) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Yale SOM MBA resume template, Yale SOM MBA resume, Yale SOM MBA CV, YALE resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.

@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/yale-som-mba-resume-template?ref=github)
 
-![Yale SOM MBA Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c3b-271a-71b8-8854-db55880e9ad6/1797145641423.webp)
+![Yale SOM MBA Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c3b-271a-71b8-8854-db55880e9ad6/1798584671414.webp)
 
 [Download the sample PDF](yale-som-mba-resume-template.pdf)
 
